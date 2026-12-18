@@ -1,0 +1,14 @@
+{
+  "name": "@ta/experiments",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ta/auditor": "workspace:*",
+    "@ta/core": "workspace:*",
+    "@ta/evals": "workspace:*",
+    "@ta/subject": "workspace:*",
+    "js-tiktoken": "^1.0.21",
+    "zod": "4.6.6"
+  }
+}

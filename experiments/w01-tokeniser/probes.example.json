@@ -1,0 +1,23 @@
+{
+  "encodings": ["o200k_base", "cl100k_base"],
+  "strings": [
+    {
+      "id": "num-plain",
+      "group": "numbers",
+      "text": "1234567",
+      "prediction": "write yours before running"
+    },
+    { "id": "num-sep", "group": "numbers", "text": "1,234,567" }
+  ],
+  "prompts": [
+    {
+      "id": "refund-count",
+      "text": "Answer with a single number. Orders: #101 refunded, #102 shipped, #103 refunded. How many orders were refunded?",
+      "prediction": "write yours before running"
+    }
+  ],
+  "system": "/no_think",
+  "topLogprobs": 5,
+  "maxTokens": 1,
+  "temperature": 0
+}

@@ -1,0 +1,31 @@
+{
+  "name": "trace-auditor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:handcoded": "vitest run -t handcoded",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "exp:w01": "tsx --env-file-if-exists=.env experiments/w01-tokeniser/run.ts",
+    "ta": "tsx --env-file-if-exists=.env packages/cli/src/main.ts",
+    "mcp:subject": "tsx --env-file-if-exists=.env packages/subject/src/mcp-server.ts",
+    "exp:w02": "tsx --env-file-if-exists=.env experiments/w02-fewshot/run.ts",
+    "exp:w05": "tsx --env-file-if-exists=.env experiments/w05-prompts/run.ts",
+    "exp:w10": "tsx --env-file-if-exists=.env experiments/w10-memory/run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "tsx": "^4.23.16",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=22.19"
+  },
+  "packageManager": "pnpm@10.33.0"
+}
